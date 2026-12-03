@@ -177,6 +177,26 @@ The notebook saves its files under `Plastic_Waste_Project/models/`:
 
 Training-loss plots and other results are saved or displayed by the notebook. The prediction helper displays the selected image, prints the predicted class and confidence, and returns both values.
 
+### Example notebook outputs
+
+The following screenshots show outputs from one notebook run; results may differ with another dataset or training run.
+
+**Model summary**
+
+![MobileNetV2 classifier model summary](assets/outputs/model-summary.png)
+
+**Training and validation loss**
+
+![Training and validation loss across epochs](assets/outputs/training-loss.png)
+
+**Test-set confusion matrix**
+
+![Confusion matrix for the test-set evaluation](assets/outputs/confusion-matrix.png)
+
+**Single-image prediction**
+
+![Example image prediction with class and confidence](assets/outputs/sample-prediction.png)
+
 ## Possible improvements
 
 - **Add object detection:** train or fine-tune an object-detection model with bounding-box annotations so it can locate waste and draw boxes, rather than only classifying the whole image.
